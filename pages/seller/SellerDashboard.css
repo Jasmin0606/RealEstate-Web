@@ -1,0 +1,48 @@
+.seller-dashboard { padding-top: calc(var(--nav-h) + var(--sp-8)); padding-bottom: var(--sp-16); }
+
+.seller-dashboard__header {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: var(--sp-8);
+}
+.seller-dashboard__header h1 { margin-bottom: var(--sp-1); }
+.seller-dashboard__header p  { color: var(--c-muted); font-size: 14px; }
+
+.seller-dashboard__table { border: 1px solid var(--c-border); border-radius: var(--radius); overflow: hidden; }
+
+.seller-dashboard__table-head {
+  display: grid; grid-template-columns: 2fr 1fr 100px 80px 100px 200px;
+  gap: var(--sp-4); padding: var(--sp-3) var(--sp-5);
+  background: var(--c-surface);
+  font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-muted);
+  border-bottom: 1px solid var(--c-border);
+}
+.seller-dashboard__row {
+  display: grid; grid-template-columns: 2fr 1fr 100px 80px 100px 200px;
+  gap: var(--sp-4); padding: var(--sp-4) var(--sp-5);
+  align-items: center;
+  border-bottom: 1px solid var(--c-border);
+  transition: background var(--t-fast);
+}
+.seller-dashboard__row:last-child { border-bottom: none; }
+.seller-dashboard__row:hover { background: var(--c-surface); }
+
+.seller-dashboard__prop { display: flex; align-items: center; gap: var(--sp-3); }
+.seller-dashboard__img {
+  width: 60px; height: 45px; border-radius: var(--radius-sm);
+  overflow: hidden; flex-shrink: 0; background: var(--c-surface);
+}
+.seller-dashboard__img img { width: 100%; height: 100%; object-fit: cover; }
+.seller-dashboard__img-placeholder { width: 100%; height: 100%; background: var(--c-border); }
+.seller-dashboard__prop-title { font-size: 14px; font-weight: 400; color: var(--c-black); line-height: 1.3; }
+.seller-dashboard__prop-loc   { font-size: 12px; color: var(--c-muted); margin-top: 2px; }
+.seller-dashboard__price  { font-weight: 500; font-size: 14px; }
+.seller-dashboard__views  { font-size: 14px; color: var(--c-mid); }
+.seller-dashboard__time   { font-size: 13px; color: var(--c-muted); }
+.seller-dashboard__actions { display: flex; gap: var(--sp-2); justify-content: flex-end; }
+.seller-dashboard__delete  { color: var(--c-error) !important; }
+.seller-dashboard__delete:hover { background: #fdf0ef !important; }
+
+@media (max-width: 1024px) {
+  .seller-dashboard__table-head { display: none; }
+  .seller-dashboard__row { grid-template-columns: 1fr; gap: var(--sp-2); }
+}
